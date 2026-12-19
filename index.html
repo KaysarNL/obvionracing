@@ -20,14 +20,14 @@
     nav ul{list-style:none;display:flex;gap:30px;}
     nav a{color:#ccc;text-decoration:none;font-family:Asap,Arial,sans-serif;font-size:.95rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;transition:color .2s}
     nav a:hover{color:#ff7c07}
-    .hero{background:linear-gradient(135deg,#1a0010 0%,#3d0030 50%,#1a0010 100%);color:#fff;display:flex;align-items:center;justify-content:center;gap:72px;padding:70px 48px;min-height:440px;position:relative;overflow:hidden}
-    .hero-tekst{position:relative;z-index:1;max-width:520px}
+    .hero{background:linear-gradient(135deg,#1a0010 0%,#3d0030 50%,#1a0010 100%);color:#fff;display:flex;align-items:center;justify-content:center;gap:clamp(48px,6vw,110px);padding:80px 5%;min-height:480px;position:relative;overflow:hidden}
+    .hero-tekst{position:relative;z-index:1;max-width:660px}
     .hero-tekst .hero-buttons{justify-content:flex-start}
-    .hero-polaroid{position:relative;z-index:1;flex-shrink:0;width:340px;background:#fff;padding:14px 14px 58px;margin:0;transform:rotate(4deg);box-shadow:0 22px 44px rgba(0,0,0,.45);transition:transform .4s}
+    .hero-polaroid{position:relative;z-index:1;flex-shrink:0;width:clamp(320px,32vw,480px);background:#fff;padding:14px 14px 58px;margin:0;transform:rotate(4deg);box-shadow:0 22px 44px rgba(0,0,0,.45);transition:transform .4s}
     .hero-polaroid.zonder-tekst{padding-bottom:36px}
     .hero-polaroid:hover{transform:rotate(1deg) scale(1.03)}
     .hero-polaroid img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 60%;display:block}
-    .hero-polaroid figcaption{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-family:"Bradley Hand","Segoe Print","Comic Sans MS",cursive;font-size:1.6rem;color:#3d0030}
+    .hero-polaroid figcaption{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-family:"Bradley Hand","Segoe Print","Comic Sans MS",cursive;font-size:clamp(1.4rem,1.8vw,1.9rem);color:#3d0030}
     .hero-polaroid::before{content:"";position:absolute;top:-14px;left:50%;width:110px;height:30px;margin-left:-55px;background:rgba(255,124,7,.8);transform:rotate(-5deg)}
     @media(max-width:768px){.hero{flex-direction:column;gap:44px;padding:50px 20px 60px;text-align:center}.hero-tekst .hero-buttons{justify-content:center}.hero-polaroid{width:260px}}
     .hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent,transparent 40px,rgba(166,20,98,.08) 40px,rgba(166,20,98,.08) 80px);pointer-events:none}
