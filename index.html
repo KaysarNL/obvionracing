@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
   <meta name="robots" content="noindex, nofollow">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Obvion Racing Team">
@@ -129,11 +130,46 @@
     .nieuws-card p{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
     .nws-lees-meer{padding:10px 0;margin-top:4px;font-size:.92rem}
     .gbq p{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+    .gbq.open p{display:block;-webkit-line-clamp:unset;overflow:visible}
+    .gbq-meer{background:none;border:none;color:#a61462;font-family:Asap,Arial,sans-serif;font-size:.9rem;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px 0 10px;margin-top:-10px;display:block}
     .agenda-date .month{font-size:.8rem}
     .route-label{font-size:.78rem}
     .route-dl{font-size:.75rem}
     .weather-desc,.weather-wind,.weather-unavailable{font-size:.78rem}
     .fab-label{font-size:.72rem}
+    .agenda-section{background:#f8f0f5;color:#1a0010;padding:52px 0 44px}
+    .agenda-inner{max-width:1100px;margin:0 auto;padding:0 40px}
+    .agenda-section h2{color:#a61462;margin-bottom:20px}
+    .agenda-list{display:flex;flex-direction:row;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 40px 16px;margin:0 -40px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+    .agenda-item{flex:0 0 310px;scroll-snap-align:start;background:#fff;border:none;border-radius:16px;padding:0;display:flex;flex-direction:column;align-items:stretch;gap:0;overflow:hidden;box-shadow:0 4px 18px rgba(166,20,98,.10);transition:transform .2s}
+    .agenda-item:hover{transform:translateY(-3px)}
+    .tk-kop{background:#a61462;color:#fff;padding:12px 18px;display:flex;justify-content:space-between;align-items:center}
+    .tk-kop .day{font-size:1.8rem;font-weight:700;line-height:1}
+    .tk-kop .month{font-size:1rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-left:6px}
+    .tk-weekdag{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;opacity:.85}
+    .tk-body{position:relative;padding:18px;border-top:2px dashed #f0d8e6;display:flex;flex-direction:column;gap:10px;flex:1}
+    .tk-body::before,.tk-body::after{content:"";position:absolute;top:-10px;width:18px;height:18px;border-radius:50%;background:#f8f0f5}
+    .tk-body::before{left:-9px}.tk-body::after{right:-9px}
+    .tk-body h4{font-family:Asap,Arial,sans-serif;font-size:1.1rem;font-weight:700;color:#1a0010;margin:0}
+    .tk-body p{font-family:Asap,Arial,sans-serif;color:#666;font-size:.9rem;line-height:1.5;margin:0}
+    .tk-tags{display:flex;flex-wrap:wrap;gap:6px}
+    .agenda-section .badge,.agenda-section .badge-inschrijving{display:inline-flex;align-items:center;gap:4px;background:#fdf0f7;color:#a61462;padding:4px 10px;border-radius:20px;font-size:.78rem;font-weight:700;margin:0}
+    .agenda-section .badge-inschrijving{background:#fff3e8;color:#b85600}
+    .agenda-section .ev-startinfo-blok{display:flex;gap:6px;align-items:flex-start;margin:0;background:#fdf8fb;border-left:3px solid #ff7c07;color:#555;font-size:.85rem}
+    .ev-startinfo-blok i{color:#ff7c07;font-size:1rem;margin-top:1px}
+    .tk-acties{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:4px}
+    .agenda-section .weather-widget{width:auto;align-self:auto;display:inline-flex;flex-direction:row;align-items:center;gap:6px;background:#fff;border:1px solid #f0d8e6;border-radius:20px;padding:6px 12px;margin:0;text-align:left;font-family:Asap,Arial,sans-serif;font-size:.85rem;color:#666}
+    .agenda-section .weather-widget>i{font-size:1.25rem;color:#ff7c07}
+    .agenda-section .weather-widget b{color:#1a0010;font-size:.95rem}
+    .agenda-section .weather-widget .ww{display:inline-flex;align-items:center;gap:3px;padding-left:6px;border-left:1px solid #f0d8e6}
+    .agenda-section .weather-widget .ww i{font-size:1rem;color:#a61462}
+    .agenda-section .route-widget{width:auto;align-self:auto;display:inline-flex;flex-direction:row;align-items:center;gap:6px;background:#a61462;color:#fff;border:none;border-radius:20px;padding:6px 14px;margin:0;font-family:Asap,Arial,sans-serif;font-size:.85rem;font-weight:700}
+    .agenda-section .route-widget i{font-size:1.1rem}
+    .agenda-section .route-widget:hover{background:#7e0f4b}
+    .agenda-item.voorbij{opacity:.6}.agenda-item.voorbij .tk-kop{background:#8a7a84}
+    .agenda-hint{display:none;font-family:Asap,Arial,sans-serif;font-size:.85rem;font-weight:700;color:#a61462;margin-top:2px}
+    @keyframes tkdraai{to{transform:rotate(360deg)}}.ti-loader-2{display:inline-block;animation:tkdraai 1s linear infinite}
+    @media(max-width:700px){.agenda-section{padding:40px 0 32px}.agenda-inner{padding:0 20px}.agenda-list{padding:8px 20px 14px;margin:0 -20px;gap:14px}.agenda-item{flex-basis:80%}.agenda-hint{display:block}}
     @media(max-width:700px){section{padding:36px 20px}.agenda-section{padding:40px 20px}.agenda-section h2{margin-bottom:20px}.nieuws-section{padding:40px 20px}.intro-text{margin-bottom:12px}.hero-buttons{display:none}.hero-tekst p{margin-bottom:0}.gbq:nth-child(n+3){display:none}#gastenboek{padding:40px 20px!important}.sv-sectie{padding:40px 20px!important}#downloads{padding:36px 20px!important}}
   </style>
 </head>
@@ -163,7 +199,7 @@
       <div class="section-label">Agenda</div>
       <h2 id="agenda">Komende evenementen</h2>
       <div class="agenda-list">
-        <div class="agenda-item"><div class="agenda-date"><div class="day">19</div><div class="month">Sep</div></div><div class="agenda-info"><h4>Mh2d 🇳🇱🇧🇪</h4><p>De seizoensafsluiter in het Mergelheuvelland ☺️</p><span class="badge">Toertocht</span><span class="badge-inschrijving">✍️ Collectief</span><div class="ev-startinfo-blok">&#128204; 08.30 ontbijten op mh2d terrein</div></div><div class="weather-widget" data-date="2026-09-19" data-lat="50.85" data-lon="5.69"><div class="weather-loading">&#x23F3; Laden...</div></div><a class="route-widget" href="bestanden/Mh2d_2026_60km_DEF.gpx" download="Mh2d_2026_60km_DEF.gpx" title="Download GPX route"><div class="route-icon">&#x1F5FA;&#xFE0F;</div><div class="route-label">Route</div><div class="route-dl">&#x2B07; .gpx</div></a></div>
+        <div class="agenda-item"><div class="tk-kop"><div><span class="day">19</span><span class="month">Sep</span></div><span class="tk-weekdag">za</span></div><div class="tk-body"><h4>Mh2d 🇳🇱🇧🇪</h4><p>De seizoensafsluiter in het Mergelheuvelland ☺️</p><div class="tk-tags"><span class="badge">Toertocht</span><span class="badge-inschrijving"><i class="ti ti-pencil"></i> Collectief</span></div><div class="ev-startinfo-blok"><i class="ti ti-map-pin"></i><span>08.30 ontbijten op mh2d terrein</span></div><div class="tk-acties"><div class="weather-widget" data-date="2026-09-19" data-lat="50.85" data-lon="5.69"><i class="ti ti-loader-2"></i><span>Weer laden</span></div><a class="route-widget" href="bestanden/Mh2d_2026_60km_DEF.gpx" download="Mh2d_2026_60km_DEF.gpx" title="Download GPX-route"><i class="ti ti-route"></i>Route</a></div></div></div>
       </div>
     </div>
   </div>
@@ -187,9 +223,9 @@ Hiermee komt er een einde aan een mooi wielerseizoen. We kijken terug op een aan
 <div style="display:inline-block;background:rgba(166,20,98,.12);color:#a61462;font-family:Asap,Arial,sans-serif;font-size:.75rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;padding:5px 14px;border-radius:20px;margin-bottom:18px;">Leden- en bezoekersreacties</div>
 <h2 style="font-family:Asap,Arial,sans-serif;font-size:clamp(1.8rem,3vw,2.4rem);font-weight:700;color:#a61462;margin-bottom:24px;line-height:1.2;">Uit het gastenboek</h2>
 <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;margin-bottom:24px;">
-<div class="gbq" style="background:#fff;border-radius:10px;padding:24px 22px;box-shadow:0 2px 12px rgba(166,20,98,.08);position:relative;"><div style="font-size:2.4rem;color:#e8b0d0;font-family:Georgia,serif;line-height:1;margin-bottom:10px;">“</div><p style="font-family:Asap,Arial,sans-serif;font-size:.95rem;color:#333;line-height:1.65;margin-bottom:18px;font-style:italic;">Gisteren voor het eerst mee met het Obvion Racing Team. Wat een ervaring! Dit was geen zondagsritje, maar haast een echte Giro etappe op de fiets. De professionaliteit, de soepelheid, het pure fanatisme... mijn hartslagmeter schoot spontaan in standje wauw. Mijn benen voelen nu als zwaar, maar dit smaakt naar meer! Wanneer mag ik weer mee met dit peloton der titanen?</p><div style="font-family:Asap,Arial,sans-serif;font-size:.82rem;font-weight:700;color:#a61462;letter-spacing:.5px;">— Bidon Bonvivant</div></div>
+<div class="gbq" style="background:#fff;border-radius:10px;padding:24px 22px;box-shadow:0 2px 12px rgba(166,20,98,.08);position:relative;"><div style="font-size:2.4rem;color:#e8b0d0;font-family:Georgia,serif;line-height:1;margin-bottom:10px;">“</div><p style="font-family:Asap,Arial,sans-serif;font-size:.95rem;color:#333;line-height:1.65;margin-bottom:18px;font-style:italic;">Gisteren voor het eerst mee met het Obvion Racing Team. Wat een ervaring! Dit was geen zondagsritje, maar haast een echte Giro etappe op de fiets. De professionaliteit, de soepelheid, het pure fanatisme... mijn hartslagmeter schoot spontaan in standje wauw. Mijn benen voelen nu als zwaar, maar dit smaakt naar meer! Wanneer mag ik weer mee met dit peloton der titanen?</p><button class="gbq-meer" type="button" onclick="var k=this.parentNode;k.classList.toggle('open');this.textContent=k.classList.contains('open')?'Minder':'Lees verder'">Lees verder</button><div style="font-family:Asap,Arial,sans-serif;font-size:.82rem;font-weight:700;color:#a61462;letter-spacing:.5px;">— Bidon Bonvivant</div></div>
 <div class="gbq" style="background:#fff;border-radius:10px;padding:24px 22px;box-shadow:0 2px 12px rgba(166,20,98,.08);position:relative;"><div style="font-size:2.4rem;color:#e8b0d0;font-family:Georgia,serif;line-height:1;margin-bottom:10px;">“</div><p style="font-family:Asap,Arial,sans-serif;font-size:.95rem;color:#333;line-height:1.65;margin-bottom:18px;font-style:italic;">3x lek en toch nog maximaal genieten, dat is het geheim van ons Obvion Racing team!!</p><div style="font-family:Asap,Arial,sans-serif;font-size:.82rem;font-weight:700;color:#a61462;letter-spacing:.5px;">— Der Ausdauer-cycleur</div></div>
-<div class="gbq" style="background:#fff;border-radius:10px;padding:24px 22px;box-shadow:0 2px 12px rgba(166,20,98,.08);position:relative;"><div style="font-size:2.4rem;color:#e8b0d0;font-family:Georgia,serif;line-height:1;margin-bottom:10px;">“</div><p style="font-family:Asap,Arial,sans-serif;font-size:.95rem;color:#333;line-height:1.65;margin-bottom:18px;font-style:italic;">Een Epische Strijd in de Smeltkroes van de Climate Classic! ​Dames en heren, wielerfanaten, wat we hier vandaag op deze bloedhete negentiende juni 2026 hebben gezien, tart werkelijk elke verbeelding! Ga er even goed voor zitten, want dit was er eentje voor in de geschiedenisboeken. De Climate Classic was vandaag geen gewone toertocht; nee, het was een ware overlevingstocht, een veldslag tegen de elementen, gestreden door een onverschrokken peloton van Obvion-collega’s. En man, man, man, wat een heroïek! (meer in het gastenboek)</p><div style="font-family:Asap,Arial,sans-serif;font-size:.82rem;font-weight:700;color:#a61462;letter-spacing:.5px;">— Prins de Derde</div></div>
+<div class="gbq" style="background:#fff;border-radius:10px;padding:24px 22px;box-shadow:0 2px 12px rgba(166,20,98,.08);position:relative;"><div style="font-size:2.4rem;color:#e8b0d0;font-family:Georgia,serif;line-height:1;margin-bottom:10px;">“</div><p style="font-family:Asap,Arial,sans-serif;font-size:.95rem;color:#333;line-height:1.65;margin-bottom:18px;font-style:italic;">Een Epische Strijd in de Smeltkroes van de Climate Classic! ​Dames en heren, wielerfanaten, wat we hier vandaag op deze bloedhete negentiende juni 2026 hebben gezien, tart werkelijk elke verbeelding! Ga er even goed voor zitten, want dit was er eentje voor in de geschiedenisboeken. De Climate Classic was vandaag geen gewone toertocht; nee, het was een ware overlevingstocht, een veldslag tegen de elementen, gestreden door een onverschrokken peloton van Obvion-collega’s. En man, man, man, wat een heroïek! (meer in het gastenboek)</p><button class="gbq-meer" type="button" onclick="var k=this.parentNode;k.classList.toggle('open');this.textContent=k.classList.contains('open')?'Minder':'Lees verder'">Lees verder</button><div style="font-family:Asap,Arial,sans-serif;font-size:.82rem;font-weight:700;color:#a61462;letter-spacing:.5px;">— Prins de Derde</div></div>
 </div>
 <div style="text-align:center;"><a href="gastenboek.html" style="display:inline-block;font-family:Asap,Arial,sans-serif;font-size:.9rem;font-weight:700;color:#a61462;text-decoration:none;padding:12px 28px;border:2px solid #a61462;border-radius:6px;letter-spacing:.5px;" onmouseover="this.style.background=&#39;#a61462&#39;;this.style.color=&#39;#fff&#39;" onmouseout="this.style.background=&#39;&#39;;this.style.color=&#39;#a61462&#39;">✍️ Lees meer &amp; laat een bericht achter</a></div>
 </div>
@@ -213,31 +249,31 @@ Hiermee komt er een einde aan een mooi wielerseizoen. We kijken terug op een aan
   </div>
   <script>
     function weerInfo(c){
-  if(c===0)return{icon:'\u2600\uFE0F',desc:'Helder'};
-  if(c<=2)return{icon:'\uD83C\uDF24\uFE0F',desc:'Licht bewolkt'};
-  if(c===3)return{icon:'\u2601\uFE0F',desc:'Bewolkt'};
-  if(c<=49)return{icon:'\uD83C\uDF2B\uFE0F',desc:'Mist'};
-  if(c<=59)return{icon:'\uD83C\uDF26\uFE0F',desc:'Motregen'};
-  if(c<=69)return{icon:'\uD83C\uDF27\uFE0F',desc:'Regen'};
-  if(c<=79)return{icon:'\u2744\uFE0F',desc:'Sneeuw'};
-  if(c<=82)return{icon:'\uD83C\uDF26\uFE0F',desc:'Buien'};
-  if(c<=86)return{icon:'\uD83C\uDF28\uFE0F',desc:'Sneeuwbuien'};
-  if(c<=99)return{icon:'\u26C8\uFE0F',desc:'Onweer'};
-  return{icon:'\uD83C\uDF21\uFE0F',desc:'Onbekend'};
+  if(c===0)return{icon:'<i class="ti ti-sun"></i>',desc:'Helder'};
+  if(c<=1)return{icon:'<i class="ti ti-sun"></i>',desc:'Vrijwel helder'};
+  if(c<=3)return{icon:'<i class="ti ti-cloud"></i>',desc:'Bewolkt'};
+  if(c<=49)return{icon:'<i class="ti ti-cloud-fog"></i>',desc:'Mist'};
+  if(c<=59)return{icon:'<i class="ti ti-droplet"></i>',desc:'Motregen'};
+  if(c<=69)return{icon:'<i class="ti ti-cloud-rain"></i>',desc:'Regen'};
+  if(c<=79)return{icon:'<i class="ti ti-snowflake"></i>',desc:'Sneeuw'};
+  if(c<=82)return{icon:'<i class="ti ti-cloud-rain"></i>',desc:'Buien'};
+  if(c<=86)return{icon:'<i class="ti ti-snowflake"></i>',desc:'Sneeuwbuien'};
+  if(c<=99)return{icon:'<i class="ti ti-cloud-storm"></i>',desc:'Onweer'};
+  return{icon:'<i class="ti ti-temperature"></i>',desc:'Onbekend'};
 }
 async function laadWeer(w){
   var date=w.dataset.date,lat=w.dataset.lat,lon=w.dataset.lon;
   var today=new Date();today.setHours(0,0,0,0);
   var diff=Math.round((new Date(date)-today)/86400000);
-  if(diff>15){w.innerHTML='<div class="weather-icon">\uD83D\uDCC5<\/div><div class="weather-unavailable">Voorspelling<br>nog niet<br>beschikbaar<\/div>';return;}
-  if(diff<0){w.innerHTML='<div class="weather-icon">\uD83D\uDCD6<\/div><div class="weather-unavailable">Voorbij<\/div>';return;}
+  if(diff>15){w.innerHTML='<i class="ti ti-calendar"></i><span>Weer volgt<\/span>';return;}
+  if(diff<0){w.innerHTML='<i class="ti ti-circle-check"></i><span>Voorbij<\/span>';var it=w.closest('.agenda-item');if(it){it.classList.add('voorbij');it.parentNode.appendChild(it);}return;}
   try{
     var url='https://api.open-meteo.com/v1/forecast?latitude='+lat+'&longitude='+lon+'&daily=weathercode,temperature_2m_max,temperature_2m_min&hourly=windspeed_10m&timezone=Europe%2FAmsterdam&start_date='+date+'&end_date='+date;
     var r=await fetch(url),d=await r.json();
     var info=weerInfo(d.daily.weathercode[0]);
     var tmax=Math.round(d.daily.temperature_2m_max[0]),tmin=Math.round(d.daily.temperature_2m_min[0]),wind=Math.round(d.hourly.windspeed_10m[9]);
-    w.innerHTML='<div class="weather-icon">'+info.icon+'<\/div><div class="weather-temp">'+tmax+'\u00B0\/'+tmin+'\u00B0<\/div><div class="weather-desc">'+info.desc+'<\/div><div class="weather-wind">\uD83D\uDCA8 '+wind+' km\/u (09:00)<\/div>';
-  }catch(e){w.innerHTML='<div class="weather-unavailable">Niet beschikbaar<\/div>';}
+    w.title=info.desc+', wind om 09:00';w.innerHTML=info.icon+'<b>'+tmax+'\u00B0<\/b><span>'+tmin+'\u00B0<\/span><span class="ww"><i class="ti ti-wind"></i> '+wind+' km\/u<\/span>';
+  }catch(e){w.innerHTML='<i class="ti ti-cloud-off"></i><span>Geen weer<\/span>';}
 }
 document.querySelectorAll('.weather-widget[data-date]').forEach(laadWeer);
     function toggleNav(){var m=document.getElementById("nav-menu");var h=document.getElementById("hamburger");m.classList.toggle("open");h.classList.toggle("open");}
