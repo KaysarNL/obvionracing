@@ -20,13 +20,16 @@
     nav ul{list-style:none;display:flex;gap:30px;}
     nav a{color:#ccc;text-decoration:none;font-family:Asap,Arial,sans-serif;font-size:.95rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;transition:color .2s}
     nav a:hover{color:#ff7c07}
-    .hero{background:linear-gradient(rgba(10,0,6,.35),rgba(26,0,16,.40)),url("hero.jpg") center/cover no-repeat;color:#fff;text-align:center;padding:60px 20px 50px;position:relative;overflow:hidden}
+    .hero{background:#1a0010;color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:480px;position:relative;overflow:hidden}
+    .hero-tekst{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;padding:60px 48px}
+    .hero-foto{background:url("hero.jpg") center/cover no-repeat;min-height:320px}
+    @media(max-width:768px){.hero{grid-template-columns:1fr;min-height:0}.hero-foto{order:-1;min-height:260px}.hero-tekst{align-items:center;text-align:center;padding:40px 20px}.hero-buttons{justify-content:center!important}}
     .hero::before{display:none}
     .hero-badge{display:inline-block;background:#ff7c07;color:#fff;padding:6px 18px;border-radius:20px;font-size:.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:20px}
-    .hero h1{font-family:Asap,Arial,sans-serif;font-size:clamp(2.5rem,6vw,4.5rem);font-weight:700;letter-spacing:-1px;line-height:1.1;margin-bottom:20px}
+    .hero h1{font-family:Asap,Arial,sans-serif;font-size:clamp(2.2rem,4.5vw,3.8rem);font-weight:700;letter-spacing:-1px;line-height:1.1;margin-bottom:20px}
     .hero h1 span{color:#ff7c07}
-    .hero p{font-family:Asap,Arial,sans-serif;font-weight:400;font-size:1.2rem;color:#ddd;max-width:560px;margin:0 auto 40px;line-height:1.7}
-    .hero-buttons{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+    .hero p{font-family:Asap,Arial,sans-serif;font-weight:400;font-size:1.2rem;color:#ddd;max-width:520px;margin:0 0 32px;line-height:1.7}
+    .hero-buttons{display:flex;gap:16px;justify-content:flex-start;flex-wrap:wrap}
     .weather-fab{position:fixed;bottom:24px;right:24px;z-index:500;display:flex;flex-direction:column;align-items:flex-end;}
     .weather-fab-btn{width:56px;height:56px;border-radius:50%;background:#a61462;color:#fff;border:none;cursor:pointer;font-size:1.7rem;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px rgba(0,0,0,.35);transition:transform .2s,background .2s;}
     .weather-fab-btn:hover{transform:scale(1.1);background:#7e0f4b;}
@@ -119,6 +122,7 @@
     <button class="hamburger" id="hamburger" onclick="toggleNav()" aria-label="Menu"><span></span><span></span><span></span></button>
     <ul id="nav-menu"><li><a href="#nieuws">Nieuws</a></li><li><a href="#agenda">Agenda</a></li><li><a href="fotos.html">Foto&#39;s</a></li><li><a href="erelijst.html">Erelijst</a></li><li><a href="gastenboek.html">Gastenboek</a></li><li><a href="mailto:info@obvionracingteam.nl?subject=Graag%20contact">Contact</a></li></ul></nav>
   <div class="hero">
+   <div class="hero-tekst">
     <div class="hero-badge">🚴 Fietsclub · Opgericht 2026</div>
     <h1>Rijd met het<br><span>Obvion Racing Team</span></h1>
     <p>Samen trainen, racen en genieten</p>
@@ -126,6 +130,8 @@
       <a href="#join" class="btn btn-primary">Word lid</a>
       <a href="#agenda" class="btn btn-outline">Bekijk onze agenda</a>
     </div>
+   </div>
+   <div class="hero-foto" role="img" aria-label="Teamfoto"></div>
   </div>
   <div class="stats">
     <div class="stat"><div class="stat-number">22</div><div class="stat-label">Leden</div></div>
