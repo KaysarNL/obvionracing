@@ -20,18 +20,17 @@
     nav ul{list-style:none;display:flex;gap:30px;}
     nav a{color:#ccc;text-decoration:none;font-family:Asap,Arial,sans-serif;font-size:.95rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;transition:color .2s}
     nav a:hover{color:#ff7c07}
-    .hero{background:#f3eef1;color:#fff;position:relative;min-height:520px;display:flex;align-items:center;padding:48px 0;overflow:hidden}
-    .hero-foto{position:absolute;top:0;bottom:0;left:40%;right:0}
-    .hero-foto-binnen{position:absolute;inset:0;overflow:hidden}
-    .hero-foto-binnen::before{content:"";position:absolute;top:0;bottom:0;left:8%;right:-8%;background:url("hero.jpg") center 60%/cover no-repeat;transform-origin:55% 60%;animation:heroZoom 20s ease-in-out infinite alternate}
-    @keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.06)}}
-    @media(prefers-reduced-motion:reduce){.hero-foto-binnen::before{animation:none}}
-    .hero-tekst{position:relative;z-index:2;margin-left:5%;width:42%;max-width:560px;background:#1a0010;border-radius:16px;border-left:5px solid #ff7c07;padding:44px 40px;display:flex;flex-direction:column;align-items:flex-start;text-align:left;box-shadow:0 20px 50px rgba(26,0,16,.3)}
-    .hero-tekst h1{font-size:clamp(2rem,3.6vw,3.2rem)}
-    .hero-tekst p{margin:0 0 28px}
+    .hero{background:linear-gradient(135deg,#1a0010 0%,#3d0030 50%,#1a0010 100%);color:#fff;display:flex;align-items:center;justify-content:center;gap:72px;padding:70px 48px;min-height:440px;position:relative;overflow:hidden}
+    .hero-tekst{position:relative;z-index:1;max-width:520px}
     .hero-tekst .hero-buttons{justify-content:flex-start}
-    @media(max-width:768px){.hero{display:block;padding:0 0 24px;min-height:0}.hero-foto{position:relative;left:0;height:260px}.hero-foto-binnen::before{left:0;right:0;background-position:center}.hero-tekst{width:auto;max-width:none;margin:-40px 16px 0;padding:32px 24px;align-items:center;text-align:center}.hero-tekst .hero-buttons{justify-content:center}}
-    .hero::before{display:none}
+    .hero-polaroid{position:relative;z-index:1;flex-shrink:0;width:340px;background:#fff;padding:14px 14px 58px;margin:0;transform:rotate(4deg);box-shadow:0 22px 44px rgba(0,0,0,.45);transition:transform .4s}
+    .hero-polaroid.zonder-tekst{padding-bottom:36px}
+    .hero-polaroid:hover{transform:rotate(1deg) scale(1.03)}
+    .hero-polaroid img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 60%;display:block}
+    .hero-polaroid figcaption{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-family:"Bradley Hand","Segoe Print","Comic Sans MS",cursive;font-size:1.6rem;color:#3d0030}
+    .hero-polaroid::before{content:"";position:absolute;top:-14px;left:50%;width:110px;height:30px;margin-left:-55px;background:rgba(255,124,7,.8);transform:rotate(-5deg)}
+    @media(max-width:768px){.hero{flex-direction:column;gap:44px;padding:50px 20px 60px;text-align:center}.hero-tekst .hero-buttons{justify-content:center}.hero-polaroid{width:260px}}
+    .hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent,transparent 40px,rgba(166,20,98,.08) 40px,rgba(166,20,98,.08) 80px);pointer-events:none}
     .hero-badge{display:inline-block;background:#ff7c07;color:#fff;padding:6px 18px;border-radius:20px;font-size:.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:20px}
     .hero h1{font-family:Asap,Arial,sans-serif;font-size:clamp(2.2rem,4.5vw,3.8rem);font-weight:700;letter-spacing:-1px;line-height:1.1;margin-bottom:20px}
     .hero h1 span{color:#ff7c07}
@@ -138,7 +137,7 @@
       <a href="#agenda" class="btn btn-outline">Bekijk onze agenda</a>
     </div>
    </div>
-   <div class="hero-foto" role="img" aria-label="Teamfoto"><div class="hero-foto-binnen"></div></div>
+   <figure class="hero-polaroid"><img src="hero.jpg" alt="Teamfoto Obvion Racing Team"><figcaption>Climate Classic 2026</figcaption></figure>
   </div>
   <div class="stats">
     <div class="stat"><div class="stat-number">22</div><div class="stat-label">Leden</div></div>
