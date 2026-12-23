@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
   <meta name="robots" content="noindex, nofollow">
   <title>Foto's – Obvion Racing Team</title>
   <link href="https://fonts.googleapis.com/css2?family=Asap:wght@400;700&display=swap" rel="stylesheet">
@@ -17,7 +18,7 @@
     nav a.active{color:#ff7c07}
     .fotos-hero{background:linear-gradient(135deg,#1a0010 0%,#3d0030 50%,#1a0010 100%);color:#fff;text-align:center;padding:60px 20px 50px;position:relative;overflow:hidden}
     .fotos-hero::before{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:repeating-linear-gradient(45deg,transparent,transparent 40px,rgba(166,20,98,.05) 40px,rgba(166,20,98,.05) 80px);pointer-events:none}
-    .hero-badge{display:inline-block;background:#ff7c07;color:#fff;padding:6px 18px;border-radius:20px;font-size:.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:20px}
+    .hero-badge i,.section-label i{font-size:1.15em;vertical-align:-2px;margin-right:3px}footer span i{vertical-align:-2px}.hero-badge{display:inline-block;background:#ff7c07;color:#fff;padding:6px 18px;border-radius:20px;font-size:.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:20px}
     .fotos-hero h1{font-family:Asap,Arial,sans-serif;font-size:clamp(2rem,5vw,3.5rem);font-weight:700;letter-spacing:-1px;line-height:1.1}
     .fotos-hero h1 span{color:#ff7c07}
     .gallery-section{max-width:1200px;margin:0 auto;padding:60px 40px}
@@ -68,11 +69,11 @@
     </ul>
   </nav>
   <div class="fotos-hero">
-    <div class="hero-badge">📸 Fotogallerij</div>
+    <div class="hero-badge"><i class="ti ti-camera"></i> Fotogalerij</div>
     <h1>Onze <span>Foto's</span></h1>
   </div>
   <div class="gallery-section">
-    <div class="section-label">Fotogallerij</div>
+    <div class="section-label">Fotogalerij</div>
     <h2>Foto's van onze ritten</h2>
     <div class="gallery-grid" id="gallery">
       <div class="gallery-item" onclick="openLb(0)"><img src="fotos/Rico.jpg" alt="Club Mascotte, moe maar voldaan 😮‍💨" loading="lazy"><div class="caption">Club Mascotte, moe maar voldaan 😮‍💨</div></div>
@@ -93,7 +94,7 @@
     <button class="lb-next" onclick="moveLb(1)" title="Volgende">&#8250;</button>
   </div>
   <footer>
-    <p>&copy; 2026 Obvion Racing Team · <a href="index.html" style="color:#ff7c07;text-decoration:none;">Terug naar homepage</a> <span>🚴</span></p>
+    <p>&copy; 2026 Obvion Racing Team · <a href="index.html" style="color:#ff7c07;text-decoration:none;">Terug naar homepage</a> <span><i class="ti ti-bike"></i></span></p>
   </footer>
   <script>
     var fotos = [
