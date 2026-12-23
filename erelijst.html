@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
   <meta name="robots" content="noindex, nofollow">
   <meta property="og:url" content="https://www.obvionracingteam.nl/erelijst.html">
   <title>Erelijst – Obvion Racing Team</title>
@@ -17,7 +18,7 @@
     nav a:hover,nav a.active{color:#ff7c07}
     .erl-hero{background:linear-gradient(135deg,#1a0010 0%,#3d0030 50%,#1a0010 100%);color:#fff;text-align:center;padding:60px 20px 50px;position:relative;overflow:hidden}
     .erl-hero::before{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:repeating-linear-gradient(45deg,transparent,transparent 40px,rgba(166,20,98,.05) 40px,rgba(166,20,98,.05) 80px);pointer-events:none}
-    .hero-badge{display:inline-block;background:#ff7c07;color:#fff;padding:6px 18px;border-radius:20px;font-size:.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:20px}
+    .hero-badge i,.section-label i{font-size:1.15em;vertical-align:-2px;margin-right:3px}footer span i{vertical-align:-2px}.hero-badge{display:inline-block;background:#ff7c07;color:#fff;padding:6px 18px;border-radius:20px;font-size:.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:20px}
     .erl-hero h1{font-family:Asap,Arial,sans-serif;font-size:clamp(2rem,5vw,3.5rem);font-weight:700;letter-spacing:-1px;line-height:1.1}
     .erl-hero h1 span{color:#ff7c07}
     .erl-section{max-width:1100px;margin:0 auto;padding:60px 40px}
@@ -27,7 +28,7 @@
     .erl-card{background:#fff;border-radius:10px;padding:24px;position:relative;transition:transform .2s,box-shadow .2s;box-shadow:0 2px 12px rgba(0,0,0,.07)}
     .erl-card:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(0,0,0,.14)}
     .erl-year{position:absolute;top:16px;right:16px;background:rgba(0,0,0,.06);color:#888;font-family:Asap,Arial,sans-serif;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:20px}
-    .erl-icon{font-size:2.2rem;margin-bottom:12px;line-height:1}
+    .erl-icon{width:52px;height:52px;border-radius:14px;background:#fdf0f7;color:#a61462;display:flex;align-items:center;justify-content:center;font-size:1.7rem;margin-bottom:14px;line-height:1}
     .erl-name{font-family:Asap,Arial,sans-serif;font-size:1.05rem;font-weight:700;color:#1a0010;margin-bottom:8px;padding-right:52px;line-height:1.3}
     .erl-desc{font-family:Asap,Arial,sans-serif;font-size:.88rem;color:#888;line-height:1.6;margin-bottom:14px}
     .erl-badge{display:inline-block;background:rgba(0,0,0,.06);font-family:Asap,Arial,sans-serif;font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:20px}
@@ -55,21 +56,21 @@
     </ul>
   </nav>
   <div class="erl-hero">
-    <div class="hero-badge">🏅 Prestaties</div>
+    <div class="hero-badge"><i class="ti ti-medal"></i> Prestaties</div>
     <h1>Onze <span>Erelijst</span></h1>
   </div>
   <div class="erl-section">
-    <div class="section-label">🏅 Erelijst</div>
+    <div class="section-label"><i class="ti ti-medal"></i> Erelijst</div>
     <h2>Onze prestaties</h2>
     <div class="erl-grid">
-      <div class="erl-card" style="border-left:4px solid #d4a017;"><div class="erl-year">2026</div><div class="erl-icon">🌿</div><div class="erl-name">Climate Classic</div><div class="erl-desc">19 juni fietsten we de Climate Classic: 126km langs de toekomstige kustlijn van NL waarvan we niet hopen dat deze werkelijkheid wordt! 🌍</div><span class="erl-badge" style="color:#d4a017;">MVO</span></div>
-      <div class="erl-card" style="border-left:4px solid #ff7c07;"><div class="erl-year">2026</div><div class="erl-icon">😄</div><div class="erl-name">Ralph / Ausdauer</div><div class="erl-desc">3x pech, maar blijven gaan. Dan ben je een echte 💪🏼</div><span class="erl-badge" style="color:#ff7c07;">Prestatie</span></div>
-      <div class="erl-card" style="border-left:4px solid #a61462;"><div class="erl-year">2026</div><div class="erl-icon">🏆</div><div class="erl-name">Klimgeiten 🐐🚵🏻‍♂️</div><div class="erl-desc">Week 22: 14.000+ Hoogtemeters voor onze club</div><span class="erl-badge" style="color:#a61462;">Clubrecord</span></div>
-      <div class="erl-card" style="border-left:4px solid #a61462;"><div class="erl-year">2026</div><div class="erl-icon">🏆</div><div class="erl-name">Climate Classic 2026</div><div class="erl-desc">Onze langste afstand: 126km</div><span class="erl-badge" style="color:#a61462;">Clubrecord</span></div>
+      <div class="erl-card" style="border-left:4px solid #d4a017;"><div class="erl-year">2026</div><div class="erl-icon"><i class="ti ti-leaf"></i></div><div class="erl-name">Climate Classic</div><div class="erl-desc">19 juni fietsten we de Climate Classic: 126km langs de toekomstige kustlijn van NL waarvan we niet hopen dat deze werkelijkheid wordt! 🌍</div><span class="erl-badge" style="color:#d4a017;">MVO</span></div>
+      <div class="erl-card" style="border-left:4px solid #ff7c07;"><div class="erl-year">2026</div><div class="erl-icon"><i class="ti ti-mood-smile"></i></div><div class="erl-name">Ralph / Ausdauer</div><div class="erl-desc">3x pech, maar blijven gaan. Dan ben je een echte 💪🏼</div><span class="erl-badge" style="color:#ff7c07;">Prestatie</span></div>
+      <div class="erl-card" style="border-left:4px solid #a61462;"><div class="erl-year">2026</div><div class="erl-icon"><i class="ti ti-trophy"></i></div><div class="erl-name">Klimgeiten 🐐🚵🏻‍♂️</div><div class="erl-desc">Week 22: 14.000+ Hoogtemeters voor onze club</div><span class="erl-badge" style="color:#a61462;">Clubrecord</span></div>
+      <div class="erl-card" style="border-left:4px solid #a61462;"><div class="erl-year">2026</div><div class="erl-icon"><i class="ti ti-trophy"></i></div><div class="erl-name">Climate Classic 2026</div><div class="erl-desc">Onze langste afstand: 126km</div><span class="erl-badge" style="color:#a61462;">Clubrecord</span></div>
     </div>
   </div>
   <footer>
-    <p>&copy; 2026 Obvion Racing Team · <a href="index.html" style="color:#ff7c07;text-decoration:none;">Terug naar homepage</a> <span>🚴</span></p>
+    <p>&copy; 2026 Obvion Racing Team · <a href="index.html" style="color:#ff7c07;text-decoration:none;">Terug naar homepage</a> <span><i class="ti ti-bike"></i></span></p>
   </footer>
   <script>
     function toggleNav(){var m=document.getElementById("nav-menu");var h=document.getElementById("hamburger");m.classList.toggle("open");h.classList.toggle("open");}
