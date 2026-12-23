@@ -166,6 +166,11 @@
     .agenda-section .route-widget{width:auto;align-self:auto;display:inline-flex;flex-direction:row;align-items:center;gap:6px;background:#a61462;color:#fff;border:none;border-radius:20px;padding:6px 14px;margin:0;font-family:Asap,Arial,sans-serif;font-size:.85rem;font-weight:700}
     .agenda-section .route-widget i{font-size:1.1rem}
     .agenda-section .route-widget:hover{background:#7e0f4b}
+    .cal-widget{display:inline-flex;align-items:center;gap:6px;border:1px solid #a61462;color:#a61462;background:#fff;border-radius:20px;padding:5px 14px;font-family:Asap,Arial,sans-serif;font-size:.85rem;font-weight:700;text-decoration:none;transition:background .2s}
+    .cal-widget i{font-size:1.1rem}
+    .cal-widget:hover{background:#fdf0f7}
+    .agenda-item.voorbij .cal-widget{display:none}
+    @media(max-width:700px){.agenda-section .route-widget,.cal-widget{min-height:40px}}
     .agenda-item.voorbij{opacity:.6}.agenda-item.voorbij .tk-kop{background:#8a7a84}
     .agenda-hint{display:none;font-family:Asap,Arial,sans-serif;font-size:.85rem;font-weight:700;color:#a61462;margin-top:2px}
     @keyframes tkdraai{to{transform:rotate(360deg)}}.ti-loader-2{display:inline-block;animation:tkdraai 1s linear infinite}
@@ -213,7 +218,7 @@
       <div class="section-label">Agenda</div>
       <h2 id="agenda">Komende evenementen</h2>
       <div class="agenda-list">
-        <div class="agenda-item agenda-melding"><div class="tk-kop"><i class="ti ti-snowflake"></i><span class="tk-weekdag">Mededeling</span></div><div class="tk-body"><h4>Wij zijn in welverdiende winterslaap en keren in 2027 terug om nieuwe, mooie herinneringen te maken. Ride on!</h4></div></div><div class="agenda-item"><div class="tk-kop"><div><span class="day">19</span><span class="month">Sep</span></div><span class="tk-weekdag">za</span></div><div class="tk-body"><h4>Mh2d 🇳🇱🇧🇪</h4><p>De seizoensafsluiter in het Mergelheuvelland ☺️</p><div class="tk-tags"><span class="badge">Toertocht</span><span class="badge-inschrijving"><i class="ti ti-pencil"></i> Collectief</span></div><div class="ev-startinfo-blok"><i class="ti ti-map-pin"></i><span>08.30 ontbijten op mh2d terrein</span></div><div class="tk-acties"><div class="weather-widget" data-date="2026-09-19" data-lat="50.85" data-lon="5.69"><i class="ti ti-loader-2"></i><span>Weer laden</span></div><a class="route-widget" href="bestanden/Mh2d_2026_60km_DEF.gpx" download="Mh2d_2026_60km_DEF.gpx" title="Download GPX-route"><i class="ti ti-route"></i>Route</a></div></div></div>
+        <div class="agenda-item agenda-melding"><div class="tk-kop"><i class="ti ti-snowflake"></i><span class="tk-weekdag">Mededeling</span></div><div class="tk-body"><h4>Wij zijn in welverdiende winterslaap en keren in 2027 terug om nieuwe, mooie herinneringen te maken. Ride on!</h4></div></div><div class="agenda-item"><div class="tk-kop"><div><span class="day">19</span><span class="month">Sep</span></div><span class="tk-weekdag">za</span></div><div class="tk-body"><h4>Mh2d 🇳🇱🇧🇪</h4><p>De seizoensafsluiter in het Mergelheuvelland ☺️</p><div class="tk-tags"><span class="badge">Toertocht</span><span class="badge-inschrijving"><i class="ti ti-pencil"></i> Collectief</span></div><div class="ev-startinfo-blok"><i class="ti ti-map-pin"></i><span>08.30 ontbijten op mh2d terrein</span></div><div class="tk-acties"><div class="weather-widget" data-date="2026-09-19" data-lat="50.85" data-lon="5.69"><i class="ti ti-loader-2"></i><span>Weer laden</span></div><a class="route-widget" href="bestanden/Mh2d_2026_60km_DEF.gpx" download="Mh2d_2026_60km_DEF.gpx" title="Download GPX-route"><i class="ti ti-route"></i>Route</a><a class="cal-widget" href="agenda/2026-09-19-mh2d.ics" title="Zet dit evenement in je eigen agenda"><i class="ti ti-calendar-plus"></i>Zet in mijn agenda</a></div></div></div>
       </div><div class="agenda-hint">Veeg voor meer <i class="ti ti-arrow-right"></i></div>
     </div>
   </div>
