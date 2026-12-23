@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Obvion Racing Team//Agenda//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-09-19-mh2d@obvionracingteam.nl
+DTSTAMP:20261223T201104Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:Mh2d 🇳🇱🇧🇪
+DESCRIPTION:De seizoensafsluiter in het Mergelheuvelland ☺️\nStart: 08
+ .30 ontbijten op mh2d terrein
+URL:https://www.obvionracingteam.nl
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
