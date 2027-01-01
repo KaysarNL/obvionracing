@@ -185,6 +185,9 @@
     @keyframes sneeuw{from{background-position:0 0}to{background-position:40px 240px}}
     @media(prefers-reduced-motion:reduce){.feest .hero::after{animation:none}}
     .feest .hero-polaroid::before{background:repeating-linear-gradient(45deg,#c8102e 0 8px,#fff 8px 16px);opacity:.92}
+    .nieuwjaar .feest-balk{background:linear-gradient(90deg,#ffd479,#ffb347,#ffd479);color:#1a0010;font-size:1.05rem;padding:12px 16px;border-bottom:none}
+    .nieuwjaar .hero::after{opacity:.75;background-image:radial-gradient(3px 3px at 20px 30px,#ffd479,transparent),radial-gradient(3px 3px at 140px 80px,#ff7c07,transparent),radial-gradient(4px 4px at 90px 150px,#ff5fa8,transparent),radial-gradient(3px 3px at 200px 200px,#fff,transparent),radial-gradient(3px 3px at 60px 220px,#ffd479,transparent),radial-gradient(3px 3px at 175px 15px,#ff5fa8,transparent)}
+    .nieuwjaar .hero-polaroid::before{background:repeating-linear-gradient(45deg,#ffd479 0 8px,#fff3d1 8px 16px)}
     .card-icon{width:52px;height:52px;border-radius:14px;background:#fdf0f7;color:#a61462;display:flex;align-items:center;justify-content:center;font-size:1.7rem;margin-bottom:16px}
     .hero-badge i,.section-label i{font-size:1.1em;vertical-align:-2px}
     footer span i{vertical-align:-2px}
@@ -295,7 +298,7 @@ async function laadWeer(w){
   }catch(e){w.innerHTML='<i class="ti ti-cloud-off"></i><span>Geen weer<\/span>';}
 }
 document.querySelectorAll('.weather-widget[data-date]').forEach(laadWeer);
-    (function(){var m="auto";var d=new Date(),mo=d.getMonth(),dg=d.getDate();var aan=m==="aan"||(m==="auto"&&(mo===11||(mo===0&&dg<=6)));if(!aan)return;document.documentElement.classList.add("feest");var j=mo===11?d.getFullYear()+1:d.getFullYear();var b=document.createElement("div");b.className="feest-balk";b.innerHTML="<i class='ti ti-christmas-tree'></i> Fijne feestdagen en een sportief "+j+"! <i class='ti ti-sparkles'></i>";var h=document.querySelector(".hero");if(h)h.parentNode.insertBefore(b,h);})();
+    (function(){var m="auto";var d=new Date(),mo=d.getMonth(),dg=d.getDate();var aan=m==="aan"||(m==="auto"&&(mo===11||(mo===0&&dg<=6)));if(!aan)return;document.documentElement.classList.add("feest");var j=mo===11?d.getFullYear()+1:d.getFullYear();var b=document.createElement("div");b.className="feest-balk";var nj=mo===0;if(nj)document.documentElement.classList.add("nieuwjaar");b.innerHTML=nj?"<i class='ti ti-confetti'></i> Gelukkig nieuwjaar! Op een gezond en sportief "+j+" <i class='ti ti-bike'></i>":"<i class='ti ti-christmas-tree'></i> Fijne feestdagen en een sportief "+j+"! <i class='ti ti-sparkles'></i>";var h=document.querySelector(".hero");if(h)h.parentNode.insertBefore(b,h);})();
     function toggleNav(){var m=document.getElementById("nav-menu");var h=document.getElementById("hamburger");m.classList.toggle("open");h.classList.toggle("open");}
     document.querySelectorAll("#nav-menu a").forEach(function(a){a.addEventListener("click",function(){document.getElementById("nav-menu").classList.remove("open");document.getElementById("hamburger").classList.remove("open");});});
     function toggleCards(btn){var cards=btn.previousElementSibling;cards.classList.toggle("open");btn.textContent=cards.classList.contains("open")?"Lees minder...":"Lees meer...";}
